@@ -1,1 +1,1 @@
-![Bergius](https://cdn.discordapp.com/attachments/749348880629628939/809872315206205500/Bergius.png)
+![Bergius](https://cdn.discordapp.com/attachments/749348880629628939/809906843249278986/Bergius.png)
