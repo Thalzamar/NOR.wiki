@@ -1,0 +1,1 @@
+![Karrick Oil](https://cdn.discordapp.com/attachments/749348880629628939/809869650757681212/Karrick.png)
