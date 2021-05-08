@@ -1,0 +1,1 @@
+![Oil Sand Dia](https://cdn.discordapp.com/attachments/768561620421967872/840583032549277696/oil_sand.png)
