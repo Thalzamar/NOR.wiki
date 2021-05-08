@@ -1,0 +1,1 @@
+![Oil Shalt Dia](https://cdn.discordapp.com/attachments/768561620421967872/840582860216729610/Oil_Shale.png)
